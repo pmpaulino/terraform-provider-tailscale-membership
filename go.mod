@@ -10,7 +10,7 @@ require (
 	github.com/stretchr/testify v1.12.1
 	github.com/tailscale/hujson v0.0.0-20221223112325-20486734a56a // indirect
 	golang.org/x/tools v0.52.0
-	tailscale.com/client/tailscale/v2 v2.12.0
+	tailscale.com/client/tailscale/v2 v2.13.0
 )
 
 require (
